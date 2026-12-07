@@ -1,3 +1,4 @@
 *tar.gz
-Malta2Readout_ALINX_V1.srcs/sources_1/*/*.vhd
 Malta2Readout_ALINX_V1.cache/*
+Malta2Readout_ALINX_V1.hw/*
+Malta2Readout_ALINX_V1.runs/*
