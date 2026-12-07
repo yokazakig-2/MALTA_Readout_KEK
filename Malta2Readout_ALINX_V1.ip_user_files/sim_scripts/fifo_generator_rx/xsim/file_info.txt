@@ -1,0 +1,2 @@
+fifo_generator_rx.v,verilog,xil_defaultlib,../../../ip/fifo_generator_rx/sim/fifo_generator_rx.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v

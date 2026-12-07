@@ -1,0 +1,4 @@
+vhdl xil_defaultlib  \
+"../../../../Malta2Readout_ALINX_V1.gen/sources_1/ip/VIO_RJ45/sim/VIO_RJ45.vhd" \
+
+nosort

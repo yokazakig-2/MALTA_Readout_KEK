@@ -1,0 +1,7 @@
+vhdl xil_defaultlib  \
+"../../../ip/tri_mode_ethernet_mac_0/example_design/common/tri_mode_ethernet_mac_0_syncer_level.vhd" \
+"../../../ip/tri_mode_ethernet_mac_0/synth/physical/tri_mode_ethernet_mac_0_rgmii_v2_0_if.vhd" \
+"../../../ip/tri_mode_ethernet_mac_0/synth/tri_mode_ethernet_mac_0_block.vhd" \
+"../../../ip/tri_mode_ethernet_mac_0/synth/tri_mode_ethernet_mac_0.vhd" \
+
+nosort

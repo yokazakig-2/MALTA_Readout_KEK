@@ -1,0 +1,7 @@
+verilog xil_defaultlib --include "../../../ipstatic" \
+"../../../ip/Clk_Provider/Clk_Provider_clk_wiz.v" \
+"../../../ip/Clk_Provider/Clk_Provider.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

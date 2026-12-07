@@ -1,0 +1,2 @@
+VIO_RJ45.vhd,vhdl,xil_defaultlib,../../../../Malta2Readout_ALINX_V1.gen/sources_1/ip/VIO_RJ45/sim/VIO_RJ45.vhd,incdir="../../../../Malta2Readout_ALINX_V1.gen/sources_1/ip/VIO_RJ45/hdl/verilog"incdir="../../../../Malta2Readout_ALINX_V1.gen/sources_1/ip/VIO_RJ45/hdl"
+glbl.v,Verilog,xil_defaultlib,glbl.v

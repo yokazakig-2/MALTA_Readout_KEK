@@ -1,0 +1,5 @@
+tri_mode_ethernet_mac_0_syncer_level.vhd,vhdl,xil_defaultlib,../../../ip/tri_mode_ethernet_mac_0/example_design/common/tri_mode_ethernet_mac_0_syncer_level.vhd,
+tri_mode_ethernet_mac_0_rgmii_v2_0_if.vhd,vhdl,xil_defaultlib,../../../ip/tri_mode_ethernet_mac_0/synth/physical/tri_mode_ethernet_mac_0_rgmii_v2_0_if.vhd,
+tri_mode_ethernet_mac_0_block.vhd,vhdl,xil_defaultlib,../../../ip/tri_mode_ethernet_mac_0/synth/tri_mode_ethernet_mac_0_block.vhd,
+tri_mode_ethernet_mac_0.vhd,vhdl,xil_defaultlib,../../../ip/tri_mode_ethernet_mac_0/synth/tri_mode_ethernet_mac_0.vhd,
+glbl.v,Verilog,xil_defaultlib,glbl.v

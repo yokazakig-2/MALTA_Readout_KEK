@@ -1,0 +1,2 @@
+fifo_IPbus.v,verilog,xil_defaultlib,../../../../Malta2Readout_ALINX_V1.gen/sources_1/ip/fifo_IPbus/sim/fifo_IPbus.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v

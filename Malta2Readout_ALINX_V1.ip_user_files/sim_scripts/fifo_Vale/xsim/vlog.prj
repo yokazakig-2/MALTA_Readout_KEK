@@ -1,0 +1,6 @@
+verilog xil_defaultlib  \
+"../../../../Malta2Readout_ALINX_V1.gen/sources_1/ip/fifo_Vale/sim/fifo_Vale.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort
